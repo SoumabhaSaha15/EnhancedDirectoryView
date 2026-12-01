@@ -1,8 +1,10 @@
 import path from "path";
-import { defineConfig, lazyPlugins } from "vite-plus";
-import zip from "vite-plugin-zip-pack";
+
 import tailwindcss from "@tailwindcss/vite";
 import webExtension from "vite-plugin-web-extension";
+import zip from "vite-plugin-zip-pack";
+import { defineConfig, lazyPlugins } from "vite-plus";
+
 import pkg from "./package.json" with { type: "json" };
 
 export default defineConfig(() => {
@@ -10,7 +12,14 @@ export default defineConfig(() => {
     staged: {
       "*": "vp check --fix",
     },
-    fmt: {},
+    fmt: {
+      semi: true,
+      singleQuote: false,
+      sortImports: {
+        ignoreCase: true,
+        order: "asc",
+      },
+    },
     lint: {
       jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
       rules: { "vite-plus/prefer-vite-plus-imports": "error" },

@@ -48,12 +48,12 @@ Then load the generated `dist/` folder as described above.
 
 ## Development
 
-| Command         | Description                                      |
-| --------------- | ------------------------------------------------ |
-| `pnpm dev`      | Start Vite in development/watch mode             |
-| `pnpm build`    | Build the extension into `dist/` and zip it into `release/` |
-| `pnpm compile`  | Type-check the project with `tsc --noEmit`      |
-| `pnpm gen-icons`| Regenerate all extension icon sizes from `public/folder.svg` |
+| Command          | Description                                                  |
+| ---------------- | ------------------------------------------------------------ |
+| `pnpm dev`       | Start Vite in development/watch mode                         |
+| `pnpm build`     | Build the extension into `dist/` and zip it into `release/`  |
+| `pnpm compile`   | Type-check the project with `tsc --noEmit`                   |
+| `pnpm gen-icons` | Regenerate all extension icon sizes from `public/folder.svg` |
 
 ### Project structure
 
@@ -72,7 +72,7 @@ Then load the generated `dist/` folder as described above.
 
 > **Note on `index.css`:** the heavy use of `!` (important) utilities is deliberate — the extension must override the browser's own user-agent styles for the directory listing, and specificity battles are not worth fighting here.
 
-> ### You can change the theme with total **35 different themes** provided by daisy-UI if you rebuild the stylesheet. You have to modify `index.css` plugin and root scopes.  
+> ### You can change the theme with total **35 different themes** provided by daisy-UI if you rebuild the stylesheet. You have to modify `index.css` plugin and root scopes.
 
 ## Credits
 

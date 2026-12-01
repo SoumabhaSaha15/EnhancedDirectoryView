@@ -12,31 +12,18 @@
   },
   "content_scripts": [
     {
-      "css": [
-        "index.css"
-      ],
-      "js": [
-        "main.ts"
-      ],
-      "matches": [
-        "file:///*"
-      ],
+      "css": ["index.css"],
+      "js": ["main.ts"],
+      "matches": ["file:///*"],
       "run_at": "document_idle"
     }
   ],
   "author": "soumabhasaha1509+github@gmail.com",
-  "host_permissions": [
-    "file:///*"
-  ],
+  "host_permissions": ["file:///*"],
   "web_accessible_resources": [
     {
-      "resources": [
-        "file.svg",
-        "folder.svg"
-      ],
-      "matches": [
-        "file:///*"
-      ]
+      "resources": ["file.svg", "folder.svg"],
+      "matches": ["file:///*"]
     }
   ]
 }

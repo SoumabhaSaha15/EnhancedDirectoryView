@@ -6,6 +6,8 @@
   "scripts": {
     "compile": "tsc --noEmit",
     "dev": "vp dev",
+    "fmt": "vp fmt .",
+    "lint": "vp lint .",
     "build": "vp build",
     "icon:16": "sharp -i public/folder.svg -o public/icon/16.png resize 16",
     "icon:32": "sharp -i public/folder.svg -o public/icon/32.png resize 32",
@@ -18,11 +20,11 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@types/webextension-polyfill": "^0.12.6",
-    "daisyui": "5.7.50",
+    "daisyui": "5.8.3",
     "sharp-cli": "^6.1.0",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "~7.0.2",
     "vite": "catalog:",
     "vite-plugin-web-extension": "^4.5.1",

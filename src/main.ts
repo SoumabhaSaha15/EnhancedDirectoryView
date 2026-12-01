@@ -2,9 +2,9 @@ import browser from "webextension-polyfill";
 
 const isDirectoryListing: () => boolean = () => {
   if (document.contentType !== "text/html") return false;
-  const header = document.getElementById('header');
-  return header instanceof HTMLHeadingElement && header.textContent.startsWith('Index of');
-}
+  const header = document.getElementById("header");
+  return header instanceof HTMLHeadingElement && header.textContent.startsWith("Index of");
+};
 (() => {
   if (isDirectoryListing()) {
     const fileIconUrl = browser.runtime.getURL("file.svg"),
